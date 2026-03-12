@@ -1,2 +1,5 @@
 # python-assignments
-stu python 과제
+또는 or
+# web-assignments
+
+stu python | web assignments
